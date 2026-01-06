@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Project 37 | Password Generator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="box">
+    <h1>🔐 Password Generator</h1>
+
+    <input type="text" id="result" readonly>
+
+    <div class="row">
+        <label>Uzunlik</label>
+        <input type="number" id="length" value="12" min="4" max="20">
+    </div>
+
+    <div class="row">
+        <label><input type="checkbox" id="upper" checked> Katta harflar</label>
+    </div>
+    <div class="row">
+        <label><input type="checkbox" id="lower" checked> Kichik harflar</label>
+    </div>
+    <div class="row">
+        <label><input type="checkbox" id="number" checked> Raqamlar</label>
+    </div>
+    <div class="row">
+        <label><input type="checkbox" id="symbol"> Belgilar</label>
+    </div>
+
+    <button onclick="generate()">Generate</button>
+    <button onclick="copy()">Copy</button>
+</div>
+
+<script src="./script.js"></script>
+</body>
+</html>
